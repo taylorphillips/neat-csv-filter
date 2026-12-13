@@ -1,0 +1,13 @@
+# taylorphillips local ignores (745e89)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
+*.log
+coverage.xml
